@@ -123,7 +123,5 @@ records[i]   # list of semesters -> list of courses -> [name, credit_hours, mark
 
 - Data is kept in memory only, so all changes are lost when the program exits.
 
-## Author
 
-**Sohail Abbas**
 
