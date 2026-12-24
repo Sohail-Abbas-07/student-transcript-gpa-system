@@ -105,7 +105,7 @@ Four students are pre-loaded so you can try every feature right away.
 | FA26-BCS-001 | Ayesha Khan | 2 | 1.62 | Probation |
 | FA26-BCS-002 | Bilal Ahmed | 2 | 1.09 | Probation |
 | FA26-BCS-003 | Sara Malik | 3 | 3.08 | Good Standing |
-| SP26-BSE-014 | Usman Tariq | 2 | 4.00 | Dean's List |
+| SP26-BSE-014 | Faizan Nawab | 2 | 4.00 | Dean's List |
 
 To see a transcript, choose option `6` and enter `FA26-BCS-001`.
 
