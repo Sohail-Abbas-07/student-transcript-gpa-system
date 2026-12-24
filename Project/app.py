@@ -1,3 +1,4 @@
+
 # Academic limits (change them here and the whole program follows)
 LOW_GPA_LIMIT = 2.0      # GPA below this is "low" (warning / probation / not passing)
 DEANS_LIST_GPA = 3.5     # GPA at or above this earns Dean's List
